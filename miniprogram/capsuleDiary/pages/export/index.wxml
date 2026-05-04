@@ -1,0 +1,7 @@
+<view class="page">
+  <view class="hint">导出为 TXT/PDF（占位）。实际导出编排与云端任务由 export/cloud-export 模块实现。</view>
+  <view class="actions">
+    <button type="primary" bindtap="exportTxt">导出 TXT</button>
+    <button bindtap="exportPdf">导出 PDF</button>
+  </view>
+</view>

@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="row">
+    <input class="title" placeholder="标题（可选）" value="{{title}}" bindinput="onTitleInput" />
+  </view>
+  <view class="row">
+    <textarea class="body" placeholder="正文（占位：富文本 editor 后续替换）" value="{{body}}" bindinput="onBodyInput" />
+  </view>
+  <view class="meta">字数：{{wordCount}}</view>
+  <view class="actions">
+    <button type="primary" bindtap="saveDraft">保存草稿</button>
+    <button bindtap="goCapsule">封存为时间胶囊</button>
+  </view>
+</view>

@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="hint">到期后可在此输入口令解锁（占位）。</view>
+  <input class="input" password placeholder="口令" value="{{passphrase}}" bindinput="onPassInput" />
+  <view class="actions">
+    <button type="primary" bindtap="unlock">解锁</button>
+    <button bindtap="backToCalendar">返回日历</button>
+  </view>
+</view>

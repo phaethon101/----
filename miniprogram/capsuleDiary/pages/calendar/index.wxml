@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="title">胶囊日记（占位）</view>
+  <view class="actions">
+    <button type="primary" bindtap="goEditor">新建日记</button>
+    <button bindtap="goExport">导出</button>
+  </view>
+  <view class="hint">本页为模块路由占位，用于集成验证。实际日历组件将由 calendar 模块实现。</view>
+</view>

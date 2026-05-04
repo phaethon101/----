@@ -1,0 +1,23 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  background: #f5e6d3;
+}
+
+.hint {
+  color: #5a4a3a;
+  font-size: 28rpx;
+  margin-bottom: 20rpx;
+}
+
+.picker {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 18rpx 16rpx;
+}
+
+.actions {
+  margin-top: 24rpx;
+  display: flex;
+  gap: 16rpx;
+}
